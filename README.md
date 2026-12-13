@@ -1,5 +1,8 @@
 # Daybreak UI Language
 
+> **[项目演变与接手指南](docs/PROJECT_HISTORY.md)** · 面向开发工具的浅色界面参考。仓库提供设计词汇、组件规则与可运行示例，并非服务器管理应用本体。
+
+
 Daybreak is a light-first UI language for developer tools, SSH clients, server managers, local utilities, and other software that must feel calm without becoming vague.
 
 It was distilled from the visual study of [Orange Cloud](https://github.com/YM040923/orange-cloud) and the MaidKit Daybreak redesign. It is **not** a copy of either product and does not contain their application source code.
